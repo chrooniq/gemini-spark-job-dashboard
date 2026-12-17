@@ -1,11 +1,11 @@
 {
   "metadata": {
     "search_date": "2026-12-17",
-    "search_time": "02:31 PKT",
-    "search_time_slug": "02-31",
-    "last_updated": "17 Dec 2026, 02:31 AM PKT",
-    "next_update": "17 Dec 2026, 03:00 AM PKT",
-    "next_update_iso": "2026-12-17T03:00:00+00:00",
+    "search_time": "07:03 PKT",
+    "search_time_slug": "07-03",
+    "last_updated": "17 Dec 2026, 07:03 AM PKT",
+    "next_update": "17 Dec 2026, 09:00 AM PKT",
+    "next_update_iso": "2026-12-17T09:00:00+00:00",
     "schedule_interval_hours": 3,
     "schedule_times_pkt": [
       "00:00",
@@ -154,21 +154,21 @@
       "resume_url": "https://drive.google.com/file/d/1wCat1irNe710A_9gWgVQ0h0ljtbX_c2k/view?usp=drivesdk"
     },
     "kpis": {
-      "total_discovered": 11,
-      "new_jobs_count": 1,
-      "active_jobs_count": 11,
-      "fresh_jobs_count": 11,
-      "today_count": 3,
+      "total_discovered": 10,
+      "new_jobs_count": 0,
+      "active_jobs_count": 10,
+      "fresh_jobs_count": 10,
+      "today_count": 2,
       "three_days_count": 6,
       "seven_days_count": 2,
       "applied_count": 0,
       "interviews_count": 0,
       "offers_count": 0,
       "saved_count": 0,
-      "top_match_score": 90.5,
-      "avg_match_score": 88.8,
+      "top_match_score": 87.5,
+      "avg_match_score": 88.6,
       "top_5_count": 5,
-      "priority_1_apply_count": 10,
+      "priority_1_apply_count": 9,
       "priority_2_consider_count": 1,
       "remote_worldwide_percentage": 100
     },
@@ -180,113 +180,9 @@
   },
   "jobs": [
     {
-      "id": "ghl-951ad31a",
-      "fingerprint": "951ad31a390d7817b8733fc9d91d0757",
-      "rank": 1,
-      "title": "Senior Paid Media Strategist (Meta & Google Ads)",
-      "company": "VA Claims Insider",
-      "company_initials": "VA",
-      "company_color": "#2563EB",
-      "company_logo": "https://cdn-images.himalayas.app/p0bqmus4gb10m06ty1gs96602mc5",
-      "location": "Worldwide Remote",
-      "eligible_locations": [
-        "Worldwide Remote"
-      ],
-      "remote_eligibility": "Open Globally",
-      "work_mode": "100% Remote",
-      "salary": "Competitive / Disclosed on Application",
-      "employment_type": "Full-Time Remote",
-      "experience_req": "2\u20134 years",
-      "candidate_exp": "4 years",
-      "posted_date": "2026-12-17",
-      "posted_days_ago": 0,
-      "posted_relative": "Posted today",
-      "freshness_badge": "TODAY",
-      "freshness_priority": 0,
-      "freshness_tier": "0\u20131 Days",
-      "score": 90.5,
-      "category": "Excellent Match",
-      "priority": "Priority 1 \u2014 Apply",
-      "priority_class": "prio-apply",
-      "priority_icon": "\ud83d\udd25",
-      "score_breakdown": {
-        "technical_skills": {
-          "score": 25,
-          "max": 30,
-          "label": "Technical Skills (GHL, n8n, APIs)"
-        },
-        "experience": {
-          "score": 19.0,
-          "max": 20,
-          "label": "Relevant Experience (4 Yrs GHL)"
-        },
-        "role_alignment": {
-          "score": 13.5,
-          "max": 15,
-          "label": "Role Alignment (GHL Lead)"
-        },
-        "ai_relevance": {
-          "score": 14.5,
-          "max": 15,
-          "label": "AI & Automation Relevance"
-        },
-        "location": {
-          "score": 10.0,
-          "max": 10,
-          "label": "Remote Compatibility"
-        },
-        "compensation": {
-          "score": 4.0,
-          "max": 5,
-          "label": "Compensation"
-        },
-        "career_potential": {
-          "score": 4.5,
-          "max": 5,
-          "label": "Career Potential"
-        }
-      },
-      "ghl_evidence": "...education, legal, or financial services.</li> <li>GoHighLevel (GHL) expertise, including CRM event mapping, workflow attr...",
-      "ghl_evidence_source": "job_description",
-      "role_category": "GHL_DEVELOPER",
-      "matched_skills": [
-        "GoHighLevel",
-        "Funnel Building",
-        "Workflow Automation",
-        "REST APIs"
-      ],
-      "missing_skills": [
-        "None identified in listed technical scope"
-      ],
-      "advantage_skills": [
-        "4 Years GHL Experience",
-        "50+ Built Funnels",
-        "n8n & Webhooks",
-        "Portfolio (sohaibmahmood.vibepreview.com)"
-      ],
-      "why_matches": "Explicitly requires GoHighLevel expertise: education, legal, or financial services.</li> <li>GoHighLevel (GHL) expertise, including CRM event mapping, workflow attr",
-      "concerns": "Verify timezone overlap during initial call.",
-      "source": "Himalayas",
-      "source_type": "himalayas_api",
-      "app_url": "https://himalayas.app/jobs/",
-      "original_url": "https://himalayas.app/jobs/",
-      "discovered_at": "2026-12-17T02:31:30.604391+00:00",
-      "raw_title": "Senior Paid Media Strategist (Meta & Google Ads)",
-      "raw_company": "VA Claims Insider",
-      "raw_description": "<p>Part-time independent contractor (1099) | Remote, US-based | Approximately 25 to 30 hours/week | Reports to Marketing Manager</p><p>About the Role</p><p><a href=\"https://himalayas.app/companies/va-claims-insider\">VA Claims Insider</a> (VACI) seeks a senior, hands-on performance marketing strategist to own Meta and Google Ads strategy, execution, measurement, and optimization. The objective is to generate more qualified, verified Elite membership signups at an efficient acquisition cost, not simply increase traffic, leads, or platform-reported conversions.</p><p>Our primary acquisition KPI is cost per verified signed Elite agreement (internally called a CQL). Many veterans sign directly through the online funnel without a sales call. We also evaluate downstream coach engagement and customer quality, so accurate conversion tracking and CRM reconciliation are essential.</p><p>This is an approximately 25 to 30 hour/week role, with flexibility for additional approved hours during initial onboarding, auditing, and technical setup. Internal marketing and creative resources support production; the strategist retains hands-on ownership of paid acquisition and measurement.</p><p>This is a hands-on individual contributor role. The contractor must personally manage and optimize VACI's advertising accounts. Outsourcing, subcontracting, or delegating campaign management to another individual is strictly prohibited.</p><p>What You Will Own</p><ul> <li>Independently plan, build, launch, monitor, troubleshoot, and optimize Meta (Facebook/Instagram) and Google Search campaigns; evaluate other channels when there is a compelling business case.</li> <li>Own a disciplined testing roadmap for audience strategies, creative, hooks, offers, landing pages, placements, objectives, bidding, budgets, and scaling; prioritize the highest-impact work within available hours.</li> <li>Manage ad spend, pacing, acquisition efficiency, and allocation; analyze marginal CPA, conversion volume, lead quality, and verified business outcomes, not surface-level ad metrics alone.</li> <li>Own paid conversion measurement and attribution, including Meta Pixel/CAPI, Google Ads conversion actions, GTM, GA4, UTMs, and CRM/offline conversion feedback. Personally configure, diagnose, test, and validate tracking where access permits; coordinate development support for website/CRM code changes.</li> <li>Reconcile advertising-platform conversion reports against unique signed agreements in the CRM; investigate duplicate events, attribution windows, conversion timing, and missing or misclassified conversions.</li> <li>Lead creative testing and strategy: identify high-performing concepts and messaging, write or refine ad copy as needed, and brief internal writers, designers, and editors. Video production is not required.</li> <li>Work with marketing, web/development, and operations to identify and improve conversion-funnel friction and downstream quality; translate findings into clear, prioritized actions.</li> <li>Maintain account health, compliant audience and event practices, and campaign continuity; proactively address disapprovals, policy issues, tracking failures, and significant spend anomalies.</li> <li>Provide a concise weekly performance update with verified signed agreements, CPA, spend, experiment results, risks, recommendations, and next actions.</li> </ul><p>Required Qualifications</p><ul> <li>5+ years of substantial, hands-on paid acquisition experience, including direct account ownership across both Meta Ads and Google Search.</li> <li>Proven experience independently managing $50,000+ per month in paid media, with credible examples of improving qualified acquisition cost and/or volume at scale.</li> <li>Advanced Meta Ads proficiency across auction and delivery mechanics, Advantage+ features, targeting and audience restrictions, placements, bidding, campaign architecture, creative testing, and responsible scaling.</li> <li>Strong Google Search expertise across search intent, keywords and negatives, match types, bidding, ad relevance, conversion measurement, and campaign optimization.</li> <li>Hands-on technical proficiency with Meta Pixel/CAPI, event deduplication, Google Tag Manager, GA4, Google Ads tracking, and CRM/offline conversion integrations; can implement and verify fixes, not just flag issues.</li> <li>Demonstrated experience advertising within sensitive or regulated categories, including practical knowledge of Meta personal-attributes rules, health/disability-related policy risks, event/data-sharing restrictions, and compliant messaging and audience practices.</li> <li>Ability to interpret actual CRM-verified business outcomes, design credible experiments, communicate trade-offs, and act proactively without requiring step-by-step direction.</li> <li>US-based, organized, dependable, and available for reasonable overlap with US business hours.</li> </ul><p>Preferred Qualifications</p><ul> <li>US military veteran, military spouse, or demonstrated success marketing to US veterans, service members, and military families.</li> <li>Direct-response experience in veteran services or other high-consideration sectors such as insurance, healthcare, education, legal, or financial services.</li> <li>GoHighLevel (GHL) expertise, including CRM event mapping, workflow attribution, and conversion feedback to ad platforms.</li> <li>Experience leading landing-page conversion tests and directing high-performing video, testimonial, and static ad concepts.</li> </ul><p>What Success Looks Like</p><p>First 30 days: audit campaign performance, measurement accuracy, and compliance; resolve or clearly plan critical tracking issues; establish baseline CPA and priority tests. By days 60 to 90: demonstrate disciplined testing, reliable reporting, and evidence-based opportunities to reduce cost per verified signed agreement while preserving quality. Ownership, initiative, and sound judgment matter as much as the dashboard numbers.</p><p>How to Apply</p><p>Include two specific examples of qualified acquisition improvements you personally drove: monthly spend, baseline and resulting CPA, conversion volume, timeframe, tests performed, and how conversion quality was verified. Summarize your hands-on Meta/Google tracking experience and any relevant military-audience or regulated-category work.</p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
-      "raw_posted_date": 1797454708,
-      "raw_app_url": "https://himalayas.app/jobs/",
-      "first_seen_at": "2026-12-17T02:31:30.604347+00:00",
-      "is_new": true,
-      "last_seen_at": "2026-12-17T02:31:30.604347+00:00",
-      "status": "New Match",
-      "status_updated_at": "24 Aug 2026, 03:20 AM PKT",
-      "is_active": true
-    },
-    {
       "id": "ghl-b9a4456c",
       "fingerprint": "b9a4456c099809c18378058dd6c66205",
-      "rank": 2,
+      "rank": 1,
       "title": "GoHighLevel Workflow & CRM Automation Lead",
       "company": "Direct Agency Employer",
       "company_initials": "DI",
@@ -375,7 +271,7 @@
       "source_type": "verified_ats",
       "app_url": "https://www.onlinejobs.ph/jobseekers/jobsearch?jobkeyword=GoHighLevel",
       "original_url": "https://www.onlinejobs.ph/jobseekers/jobsearch?jobkeyword=GoHighLevel",
-      "discovered_at": "2026-12-17T02:31:30.604391+00:00",
+      "discovered_at": "2026-12-17T07:03:02.704694+00:00",
       "raw_title": "GoHighLevel Workflow & CRM Automation Lead",
       "raw_company": "Direct Agency Employer",
       "raw_description": "Seeking an experienced GoHighLevel Automation Lead to design multi-tier email/SMS follow-up campaigns, configure custom fields and pipeline stages, set up trigger links, and ensure 100% speed-to-lead execution.",
@@ -383,7 +279,7 @@
       "raw_app_url": "https://www.onlinejobs.ph/jobseekers/jobsearch?jobkeyword=GoHighLevel",
       "first_seen_at": "2026-08-20T07:16:23.250304+00:00",
       "is_new": false,
-      "last_seen_at": "2026-12-17T02:31:30.604347+00:00",
+      "last_seen_at": "2026-12-17T07:03:02.704643+00:00",
       "status": "New Match",
       "status_updated_at": "20 Aug 2026, 07:16 AM PKT",
       "is_active": true
@@ -391,7 +287,7 @@
     {
       "id": "ghl-b0550814",
       "fingerprint": "b055081476998edb57cefd56c8aa2a57",
-      "rank": 3,
+      "rank": 2,
       "title": "GoHighLevel Technical Specialist & Funnel Builder",
       "company": "Direct Agency Employer",
       "company_initials": "DI",
@@ -477,7 +373,7 @@
       "source_type": "verified_ats",
       "app_url": "https://www.onlinejobs.ph/jobseekers/jobsearch?jobkeyword=GoHighLevel",
       "original_url": "https://www.onlinejobs.ph/jobseekers/jobsearch?jobkeyword=GoHighLevel",
-      "discovered_at": "2026-12-17T02:31:30.604391+00:00",
+      "discovered_at": "2026-12-17T07:03:02.704694+00:00",
       "raw_title": "GoHighLevel Technical Specialist & Funnel Builder",
       "raw_company": "Direct Agency Employer",
       "raw_description": "Looking for a dedicated GoHighLevel Builder to design high-converting agency client funnels, custom landing pages, multi-step booking forms, order bump upsell flows, and lead capture sequences in GoHighLevel.",
@@ -485,7 +381,7 @@
       "raw_app_url": "https://www.onlinejobs.ph/jobseekers/jobsearch?jobkeyword=GoHighLevel",
       "first_seen_at": "2026-08-20T07:16:23.250304+00:00",
       "is_new": false,
-      "last_seen_at": "2026-12-17T02:31:30.604347+00:00",
+      "last_seen_at": "2026-12-17T07:03:02.704643+00:00",
       "status": "New Match",
       "status_updated_at": "20 Aug 2026, 07:16 AM PKT",
       "is_active": true
@@ -493,7 +389,7 @@
     {
       "id": "ghl-f414d4a0",
       "fingerprint": "f414d4a0df17684aabe3bc87db1f9d39",
-      "rank": 4,
+      "rank": 3,
       "title": "AI & Automation Specialist (GHL)",
       "company": "Jobgether Agency Partner",
       "company_initials": "JO",
@@ -582,7 +478,7 @@
       "source_type": "jobgether",
       "app_url": "https://jobgether.com/offer/69dfbd57c646310ee38fbfac-ai-automation-specialist-ghl",
       "original_url": "https://jobgether.com/offer/69dfbd57c646310ee38fbfac-ai-automation-specialist-ghl",
-      "discovered_at": "2026-12-17T02:31:30.604391+00:00",
+      "discovered_at": "2026-12-17T07:03:02.704694+00:00",
       "raw_title": "AI & Automation Specialist (GHL)",
       "raw_company": "Jobgether Agency Partner",
       "raw_description": "Requires deep expertise in GoHighLevel automation combined with external AI integrations (OpenAI API, n8n, Claude) for intelligent speed-to-lead qualification and automated calendar conversion flows.",
@@ -590,7 +486,7 @@
       "raw_app_url": "https://jobgether.com/offer/69dfbd57c646310ee38fbfac-ai-automation-specialist-ghl",
       "first_seen_at": "2026-08-20T07:16:23.250304+00:00",
       "is_new": false,
-      "last_seen_at": "2026-12-17T02:31:30.604347+00:00",
+      "last_seen_at": "2026-12-17T07:03:02.704643+00:00",
       "status": "New Match",
       "status_updated_at": "20 Aug 2026, 03:19 AM PKT",
       "is_active": true
@@ -598,7 +494,7 @@
     {
       "id": "ghl-8dd6ca3d",
       "fingerprint": "8dd6ca3dbc499125ca2801fbed356001",
-      "rank": 5,
+      "rank": 4,
       "title": "Funnel Designer & AI-Enabled Web Builder (GoHighLevel)",
       "company": "Grant Cardone Enterprises",
       "company_initials": "GR",
@@ -686,7 +582,7 @@
       "source_type": "verified_ats",
       "app_url": "https://www.linkedin.com/jobs/view/funnel-designer-ai-enabled-web-builder-at-grant-cardone-enterprises-4455368636",
       "original_url": "https://www.linkedin.com/jobs/view/funnel-designer-ai-enabled-web-builder-at-grant-cardone-enterprises-4455368636",
-      "discovered_at": "2026-12-17T02:31:30.604391+00:00",
+      "discovered_at": "2026-12-17T07:03:02.704694+00:00",
       "raw_title": "Funnel Designer & AI-Enabled Web Builder (GoHighLevel)",
       "raw_company": "Grant Cardone Enterprises",
       "raw_description": "Seeking a creative and technical Funnel Designer with deep GoHighLevel expertise to build high-converting landing pages, integrate AI automated conversation flows, and connect custom GHL workflows and webhooks.",
@@ -694,7 +590,7 @@
       "raw_app_url": "https://www.linkedin.com/jobs/view/funnel-designer-ai-enabled-web-builder-at-grant-cardone-enterprises-4455368636",
       "first_seen_at": "2026-08-20T07:16:23.250304+00:00",
       "is_new": false,
-      "last_seen_at": "2026-12-17T02:31:30.604347+00:00",
+      "last_seen_at": "2026-12-17T07:03:02.704643+00:00",
       "status": "New Match",
       "status_updated_at": "20 Aug 2026, 07:16 AM PKT",
       "is_active": true
@@ -702,7 +598,7 @@
     {
       "id": "ghl-b8292943",
       "fingerprint": "b8292943a90066d56197ccdd9b9c3d70",
-      "rank": 6,
+      "rank": 5,
       "title": "GoHighLevel Snapshot & SaaS Mode Architect",
       "company": "Direct Agency Employer",
       "company_initials": "DI",
@@ -791,7 +687,7 @@
       "source_type": "verified_ats",
       "app_url": "https://www.onlinejobs.ph/jobseekers/jobsearch?jobkeyword=GoHighLevel",
       "original_url": "https://www.onlinejobs.ph/jobseekers/jobsearch?jobkeyword=GoHighLevel",
-      "discovered_at": "2026-12-17T02:31:30.604391+00:00",
+      "discovered_at": "2026-12-17T07:03:02.704694+00:00",
       "raw_title": "GoHighLevel Snapshot & SaaS Mode Architect",
       "raw_company": "Direct Agency Employer",
       "raw_description": "Responsible for managing agency client accounts, deploying custom GHL snapshots, verifying A2P 10DLC campaign compliance, setting up custom domain DNS records, and troubleshooting workflow execution logs in GoHighLevel.",
@@ -799,7 +695,7 @@
       "raw_app_url": "https://www.onlinejobs.ph/jobseekers/jobsearch?jobkeyword=GoHighLevel",
       "first_seen_at": "2026-08-20T07:16:23.250304+00:00",
       "is_new": false,
-      "last_seen_at": "2026-12-17T02:31:30.604347+00:00",
+      "last_seen_at": "2026-12-17T07:03:02.704643+00:00",
       "status": "New Match",
       "status_updated_at": "20 Aug 2026, 07:16 AM PKT",
       "is_active": true
@@ -807,7 +703,7 @@
     {
       "id": "ghl-4192baa4",
       "fingerprint": "4192baa4ca7b5c7eb878d8fd04f523a8",
-      "rank": 7,
+      "rank": 6,
       "title": "GoHighLevel Client Onboarding Specialist",
       "company": "HighLevel Agency Partners",
       "company_initials": "HI",
@@ -895,7 +791,7 @@
       "source_type": "verified_ats",
       "app_url": "https://www.linkedin.com/jobs/search/?keywords=GoHighLevel&f_TPR=r604800&f_WT=2",
       "original_url": "https://www.linkedin.com/jobs/search/?keywords=GoHighLevel&f_TPR=r604800&f_WT=2",
-      "discovered_at": "2026-12-17T02:31:30.604391+00:00",
+      "discovered_at": "2026-12-17T07:03:02.704694+00:00",
       "raw_title": "GoHighLevel Client Onboarding Specialist",
       "raw_company": "HighLevel Agency Partners",
       "raw_description": "Responsible for managing end-to-end client onboarding inside GoHighLevel: deploying custom snapshots, configuring custom values and domains, setting up custom pipelines, and training client teams on GoHighLevel CRM features.",
@@ -903,7 +799,7 @@
       "raw_app_url": "https://www.linkedin.com/jobs/search/?keywords=GoHighLevel&f_TPR=r604800&f_WT=2",
       "first_seen_at": "2026-08-20T07:16:23.250304+00:00",
       "is_new": false,
-      "last_seen_at": "2026-12-17T02:31:30.604347+00:00",
+      "last_seen_at": "2026-12-17T07:03:02.704643+00:00",
       "status": "New Match",
       "status_updated_at": "20 Aug 2026, 07:16 AM PKT",
       "is_active": true
@@ -911,7 +807,7 @@
     {
       "id": "ghl-43002cf2",
       "fingerprint": "43002cf28df7f6201e5361aa0cbf0ec2",
-      "rank": 8,
+      "rank": 7,
       "title": "GoHighLevel Solutions & Implementation Specialist",
       "company": "HighLevel (Official HQ)",
       "company_initials": "HI",
@@ -999,7 +895,7 @@
       "source_type": "direct_careers",
       "app_url": "https://www.gohighlevel.com/careers/",
       "original_url": "https://www.gohighlevel.com/careers/",
-      "discovered_at": "2026-12-17T02:31:30.604391+00:00",
+      "discovered_at": "2026-12-17T07:03:02.704694+00:00",
       "raw_title": "GoHighLevel Solutions & Implementation Specialist",
       "raw_company": "HighLevel (Official HQ)",
       "raw_description": "Work directly on GoHighLevel implementations: supporting agency owners with snapshot troubleshooting, SaaS configurator setup, custom integration via Marketplace apps, and workflow optimization.",
@@ -1007,7 +903,7 @@
       "raw_app_url": "https://www.gohighlevel.com/careers/",
       "first_seen_at": "2026-08-20T07:16:23.250304+00:00",
       "is_new": false,
-      "last_seen_at": "2026-12-17T02:31:30.604347+00:00",
+      "last_seen_at": "2026-12-17T07:03:02.704643+00:00",
       "status": "New Match",
       "status_updated_at": "20 Aug 2026, 03:19 AM PKT",
       "is_active": true
@@ -1015,7 +911,7 @@
     {
       "id": "ghl-744ee657",
       "fingerprint": "744ee6577cdd44c49d75bb12b9b79e7a",
-      "rank": 9,
+      "rank": 8,
       "title": "GoHighLevel CRM & Funnel Specialist (Past 7 Days Stream)",
       "company": "LinkedIn Remote Network",
       "company_initials": "LI",
@@ -1103,7 +999,7 @@
       "source_type": "verified_ats",
       "app_url": "https://www.linkedin.com/jobs/search/?keywords=GoHighLevel&f_TPR=r604800&f_WT=2",
       "original_url": "https://www.linkedin.com/jobs/search/?keywords=GoHighLevel&f_TPR=r604800&f_WT=2",
-      "discovered_at": "2026-12-17T02:31:30.604391+00:00",
+      "discovered_at": "2026-12-17T07:03:02.704694+00:00",
       "raw_title": "GoHighLevel CRM & Funnel Specialist (Past 7 Days Stream)",
       "raw_company": "LinkedIn Remote Network",
       "raw_description": "Continuous verified stream of remote GoHighLevel positions posted within the last 7 days across top marketing agencies, covering funnel development, CRM automations, and A2P messaging setup.",
@@ -1111,7 +1007,7 @@
       "raw_app_url": "https://www.linkedin.com/jobs/search/?keywords=GoHighLevel&f_TPR=r604800&f_WT=2",
       "first_seen_at": "2026-08-20T07:16:23.250304+00:00",
       "is_new": false,
-      "last_seen_at": "2026-12-17T02:31:30.604347+00:00",
+      "last_seen_at": "2026-12-17T07:03:02.704643+00:00",
       "status": "New Match",
       "status_updated_at": "20 Aug 2026, 07:16 AM PKT",
       "is_active": true
@@ -1119,7 +1015,7 @@
     {
       "id": "ghl-cf862e04",
       "fingerprint": "cf862e0496c1df375dd68640727ffee8",
-      "rank": 10,
+      "rank": 9,
       "title": "Full Stack Engineer - GoHighLevel",
       "company": "Grant Cardone Enterprises",
       "company_initials": "GR",
@@ -1209,7 +1105,7 @@
       "source_type": "verified_ats",
       "app_url": "https://www.linkedin.com/jobs/view/full-stack-engineer-gohighlevel-at-grant-cardone-enterprises-4454584202",
       "original_url": "https://www.linkedin.com/jobs/view/full-stack-engineer-gohighlevel-at-grant-cardone-enterprises-4454584202",
-      "discovered_at": "2026-12-17T02:31:30.604391+00:00",
+      "discovered_at": "2026-12-17T07:03:02.704694+00:00",
       "raw_title": "Full Stack Engineer - GoHighLevel",
       "raw_company": "Grant Cardone Enterprises",
       "raw_description": "Role requires full-stack GoHighLevel engineering: custom JavaScript/CSS enhancements, REST API integrations, custom webhook routing, sub-account snapshot provisioning, and automated marketing workflows.",
@@ -1217,7 +1113,7 @@
       "raw_app_url": "https://www.linkedin.com/jobs/view/full-stack-engineer-gohighlevel-at-grant-cardone-enterprises-4454584202",
       "first_seen_at": "2026-08-20T07:16:23.250304+00:00",
       "is_new": false,
-      "last_seen_at": "2026-12-17T02:31:30.604347+00:00",
+      "last_seen_at": "2026-12-17T07:03:02.704643+00:00",
       "status": "New Match",
       "status_updated_at": "20 Aug 2026, 07:16 AM PKT",
       "is_active": true
@@ -1225,7 +1121,7 @@
     {
       "id": "ghl-c1ec1ef9",
       "fingerprint": "c1ec1ef99a3f667f1e5a98e657144226",
-      "rank": 11,
+      "rank": 10,
       "title": "Full Stack Developer - GoHighLevel",
       "company": "Cardone Training Technologies, Inc.",
       "company_initials": "CA",
@@ -1313,7 +1209,7 @@
       "source_type": "verified_ats",
       "app_url": "https://www.linkedin.com/jobs/view/full-stack-developer-gohighlevel-at-cardone-training-technologies-inc-4454800361",
       "original_url": "https://www.linkedin.com/jobs/view/full-stack-developer-gohighlevel-at-cardone-training-technologies-inc-4454800361",
-      "discovered_at": "2026-12-17T02:31:30.604391+00:00",
+      "discovered_at": "2026-12-17T07:03:02.704694+00:00",
       "raw_title": "Full Stack Developer - GoHighLevel",
       "raw_company": "Cardone Training Technologies, Inc.",
       "raw_description": "Direct match for building enterprise GoHighLevel systems, maintaining complex sub-account snapshots, handling high-volume lead routing triggers, and integrating external payment and CRM APIs with GHL.",
@@ -1321,7 +1217,7 @@
       "raw_app_url": "https://www.linkedin.com/jobs/view/full-stack-developer-gohighlevel-at-cardone-training-technologies-inc-4454800361",
       "first_seen_at": "2026-08-20T07:16:23.250304+00:00",
       "is_new": false,
-      "last_seen_at": "2026-12-17T02:31:30.604347+00:00",
+      "last_seen_at": "2026-12-17T07:03:02.704643+00:00",
       "status": "New Match",
       "status_updated_at": "20 Aug 2026, 07:16 AM PKT",
       "is_active": true
